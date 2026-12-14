@@ -1,0 +1,38 @@
+title: "[적용 사례] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 방식을 자기 환경에 적용한 결과를 나누는 곳입니다. 잘 안 맞았던 경우도 환영합니다.
+  - type: textarea
+    id: setup
+    attributes:
+      label: 환경
+      description: 쓰는 플랫폼과 모델 조합, 동시에 돌리는 스레드나 세션 수, 혼자인지 팀인지.
+    validations:
+      required: true
+  - type: textarea
+    id: applied
+    attributes:
+      label: 적용한 것
+      description: 어느 문서, 양식, 스킬을 어떻게 썼는지.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 결과
+      description: 수치가 있으면 기간과 조건을 같이 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: 바꾼 점이나 맞지 않았던 점
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: 공개 전 확인
+      options:
+        - label: 비밀값, 개인정보, 회사 내부 자료, 로컬 경로가 없습니다.
+          required: true

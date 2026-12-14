@@ -1,0 +1,47 @@
+title: "[제안] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        규칙, 문서, 양식, 스킬에 대한 제안을 남기는 곳입니다. 근거가 실측이면 기간과 조건을 같이 적어 주세요.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options:
+        - 새 규칙 또는 규칙 수정
+        - 문서 보강
+        - 양식 추가 또는 수정
+        - 스킬 추가 또는 수정
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 제안
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 근거
+      description: 실측 수치, 겪은 사건, 참고 자료 주소. 수치에는 기간과 조건.
+  - type: dropdown
+    id: status
+    attributes:
+      label: 직접 써 본 정도
+      description: 문서의 [운영] [시범] [제안] 표기와 같은 기준입니다.
+      options:
+        - 운영 중 (실제로 쓰고 있음)
+        - 시범 중 (쓰고 있지만 판정 전)
+        - 아이디어 (아직 안 씀)
+    validations:
+      required: true
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: 공개 전 확인
+      options:
+        - label: 비밀값, 개인정보, 회사 내부 자료, 로컬 경로가 없습니다.
+          required: true

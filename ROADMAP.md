@@ -9,6 +9,7 @@
 - [x] 스킬 3개와 플러그인 정의
 - [x] 공개 전 점검(`IMPLEMENTATION_AUDIT.md`)
 - [x] 라이선스: 문서 CC BY 4.0, 스킬과 양식 MIT (2026-12-15 결정)
+- [x] Sponsor 버튼, Discussions 카테고리 양식 3개 (2026-12-15)
 
 ## 다음
 

@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 질문
+    url: https://github.com/Studio-Sacrum-Impietatis/ai-bigband/discussions/categories/q-a
+    about: 적용하다 생긴 질문은 Discussions Q&A에 올려 주세요. Issues는 문서 오류와 깨진 링크용입니다.
+  - name: 제안
+    url: https://github.com/Studio-Sacrum-Impietatis/ai-bigband/discussions/categories/ideas
+    about: 규칙, 문서, 양식, 스킬 제안은 Discussions Ideas에 올려 주세요.
+  - name: 적용 사례
+    url: https://github.com/Studio-Sacrum-Impietatis/ai-bigband/discussions/categories/show-and-tell
+    about: 자기 환경에 적용한 결과는 Discussions Show and tell에 올려 주세요.
