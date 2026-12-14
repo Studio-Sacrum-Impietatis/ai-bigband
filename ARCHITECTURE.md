@@ -17,6 +17,7 @@
 | `ROADMAP.md` | 남은 일과 순서 | 운영자 |
 | `IMPLEMENTATION_AUDIT.md` | 공개 전 점검 항목과 결과 | 운영자, 검토자 |
 | `LICENSE`, `LICENSE-CODE` | 문서 CC BY 4.0, 스킬과 양식과 설정 MIT | 모두 |
+| `.github/FUNDING.yml` | 레포 상단 Sponsor 버튼. 운영자 GitHub Sponsors 계정 하나만 연결 | 후원하려는 사람 |
 
 ## 문서 사이 관계
 
