@@ -6,5 +6,12 @@
   "author": {
     "name": "Studio Sacrum Impietatis"
   },
-  "keywords": ["multi-agent", "orchestration", "work-records", "rules", "cross-model-review"]
+  "keywords": [
+    "multi-agent",
+    "orchestration",
+    "work-records",
+    "rules",
+    "cross-model-review"
+  ],
+  "license": "MIT"
 }

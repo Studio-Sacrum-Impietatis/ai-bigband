@@ -82,4 +82,7 @@ ai-bigband is a field-tested playbook for running several AI agents and two or m
 
 ## 라이선스
 
-아직 정하지 않았다. 정하기 전까지는 읽고 참고하는 것만 허용한다. 계획은 `ROADMAP.md`.
+| 대상 | 라이선스 | 파일 |
+|---|---|---|
+| 문서(`docs/`, 이 README 등 산문) | CC BY 4.0. 출처(ai-bigband, Studio Sacrum Impietatis)를 밝히면 인용, 수정, 재배포 가능 | `LICENSE` |
+| 스킬, 양식, 설정(`skills/`, `templates/`, `.claude-plugin/`, `.claude/`) | MIT | `LICENSE-CODE` |

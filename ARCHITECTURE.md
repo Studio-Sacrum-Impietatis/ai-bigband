@@ -16,6 +16,7 @@
 | `CLAUDE.md` | 이 레포를 고치는 에이전트의 규칙(공개 레포 위생, 표기 금지) | 에이전트 |
 | `ROADMAP.md` | 남은 일과 순서 | 운영자 |
 | `IMPLEMENTATION_AUDIT.md` | 공개 전 점검 항목과 결과 | 운영자, 검토자 |
+| `LICENSE`, `LICENSE-CODE` | 문서 CC BY 4.0, 스킬과 양식과 설정 MIT | 모두 |
 
 ## 문서 사이 관계
 
