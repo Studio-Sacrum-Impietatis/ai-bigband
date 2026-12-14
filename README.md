@@ -76,6 +76,21 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 
 ai-bigband is a field-tested playbook for running several AI agents and two or more AI platforms in parallel as a solo developer: a lead agent (Claude) that owns code, git and decisions, a second model (Gemini via Antigravity CLI) for review, research and visual QA under a locked-down permission policy, and local models for test calls. It covers coordinator and thread orchestration, a daily start/end cycle, zero-loss work records, project scope separation, and how to keep rules and memory from rotting as they grow. Documents are written in Korean. Numbers are our own measurements with dates and conditions attached.
 
+## 질문, 제안, 적용 사례
+
+[Discussions](https://github.com/Studio-Sacrum-Impietatis/ai-bigband/discussions)에 올린다. Issues는 문서의 사실 오류와 깨진 링크용이다.
+
+| 카테고리 | 올리는 것 | 양식 |
+|---|---|---|
+| Q&A | 문서, 양식, 스킬을 적용하다 생긴 질문 | 있음 |
+| Ideas | 규칙, 문서, 양식, 스킬 제안. 직접 써 본 정도를 [운영] [시범] [제안] 기준으로 적는다 | 있음 |
+| Show and tell | 자기 환경에 적용한 결과. 수치는 기간과 조건을 같이 | 있음 |
+| General | 그 밖의 이야기 | 없음 |
+| Announcements | 판 올림, 연재와 강의 소식. 운영자만 쓴다 | 없음 |
+| Polls | 투표 | 없음 |
+
+비밀값, 개인정보, 회사 내부 자료, 로컬 경로는 올리지 않는다. 양식마다 확인 칸이 있다.
+
 ## 레포 구조
 
 `ARCHITECTURE.md`에 폴더별 역할을 적었다. 앞으로 할 일은 `ROADMAP.md`, 공개 전 점검 결과는 `IMPLEMENTATION_AUDIT.md`.

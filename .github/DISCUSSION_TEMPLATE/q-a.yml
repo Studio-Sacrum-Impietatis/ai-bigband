@@ -1,0 +1,50 @@
+title: "[질문] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        문서, 양식, 스킬을 적용하다 생긴 질문을 남기는 곳입니다. 문서의 사실 오류나 깨진 링크는 Issues에 올려 주세요.
+        비밀값, 개인정보, 회사 내부 자료, 로컬 경로는 붙이지 마세요.
+  - type: dropdown
+    id: target
+    attributes:
+      label: 관련 문서
+      options:
+        - 01 원칙
+        - 02 역할과 플랫폼
+        - 03 오케스트레이션
+        - 04 하루 사이클과 기록
+        - 05 메모리와 규칙
+        - 06 자료 분리
+        - 07 교차 검수
+        - 08 AI 플레이테스트
+        - 09 안전과 표기
+        - 10 함정
+        - references
+        - templates
+        - skills 또는 플러그인 설치
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 질문
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 환경
+      description: 쓰는 도구와 버전, 플랫폼 조합. 예를 들어 Claude Code 버전, claude.ai 프로젝트 사용 여부, 보조 모델 이름.
+  - type: textarea
+    id: tried
+    attributes:
+      label: 해 본 것
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: 공개 전 확인
+      options:
+        - label: 비밀값, 개인정보, 회사 내부 자료, 로컬 경로가 없습니다.
+          required: true

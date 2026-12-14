@@ -57,6 +57,16 @@
 | `.github/FUNDING.yml` 내용 | `github: VinylStage` 한 줄. 운영자 개인 `.github` 레포 설정과 같음 |
 | 실명, 계좌, 이메일, 다른 후원 링크 | 넣지 않음 |
 
+## 6. Discussions (2026-12-15 추가)
+
+| 항목 | 결과 |
+|---|---|
+| 카테고리 | 기본 6개(Announcements, General, Ideas, Polls, Q&A, Show and tell) 그대로. 슬러그는 공개 페이지에서 확인 |
+| 양식 파일 이름과 슬러그 일치 | `q-a.yml`, `ideas.yml`, `show-and-tell.yml` 일치 |
+| YAML 파싱 | 양식 3개, `ISSUE_TEMPLATE/config.yml` 통과 |
+| 공개 위생 | 양식 3개 모두 비밀값, 개인정보, 회사 자료, 로컬 경로 확인 칸 필수 |
+| Polls 양식 | GitHub가 지원하지 않아 없음 |
+
 ## 미실행
 
 - 플러그인 실제 설치 시험(`/plugin marketplace add`)은 공개 후 로컬 Claude Code에서 한다.
