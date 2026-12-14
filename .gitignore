@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webm
+.env
+.env.*
+work/
