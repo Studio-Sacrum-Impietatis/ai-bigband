@@ -1,0 +1,10 @@
+{
+  "name": "ai-bigband",
+  "displayName": "ai-bigband",
+  "version": "0.1.0",
+  "description": "여러 AI 에이전트와 플랫폼을 함께 쓰는 작업 방식: 보조 모델 위임, 작업 기록, 규칙 관리",
+  "author": {
+    "name": "Studio Sacrum Impietatis"
+  },
+  "keywords": ["multi-agent", "orchestration", "work-records", "rules", "cross-model-review"]
+}

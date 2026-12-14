@@ -1,0 +1,48 @@
+# ARCHITECTURE
+
+이 레포는 코드가 아니라 문서, 양식, Claude Code 플러그인으로 이루어진다.
+
+## 폴더
+
+| 경로 | 내용 | 독자 |
+|---|---|---|
+| `README.md` | 소개, 역할 이름 표, 문서 목록, 설치 방법 | 처음 온 사람 |
+| `docs/01`~`10` | 방법론 본문. 번호 순서가 읽는 순서 | 적용하려는 사람 |
+| `docs/references.md` | 근거 자료, 주소, 신뢰도 | 검증하려는 사람 |
+| `templates/` | 복사해서 쓰는 양식. 프로젝트 지침, `CLAUDE.md`, 상태 파일, 로그, 규칙 조문, 위임 요청, 결정 기록, 설정 파일 | 적용하는 사람 |
+| `skills/<name>/SKILL.md` | Claude Code 스킬 3개. 문서의 실행 순서만 담고 근거는 `docs/`를 가리킨다 | 에이전트 |
+| `.claude-plugin/` | 플러그인 정의(`plugin.json`)와 마켓플레이스 정의(`marketplace.json`) | Claude Code |
+| `.claude/settings.json` | 이 레포에서 작업하는 에이전트의 AI 표기 끄기 | 에이전트 |
+| `CLAUDE.md` | 이 레포를 고치는 에이전트의 규칙(공개 레포 위생, 표기 금지) | 에이전트 |
+| `ROADMAP.md` | 남은 일과 순서 | 운영자 |
+| `IMPLEMENTATION_AUDIT.md` | 공개 전 점검 항목과 결과 | 운영자, 검토자 |
+
+## 문서 사이 관계
+
+```mermaid
+flowchart TD
+  P["01 원칙"] --> R["02 역할과 플랫폼"]
+  P --> O["03 오케스트레이션"]
+  O --> D["04 하루 사이클과 기록"]
+  O --> M["05 메모리와 규칙"]
+  M --> S["06 자료 분리"]
+  R --> X["07 교차 검수"]
+  X --> T["08 AI 플레이테스트"]
+  X --> A["09 안전과 표기"]
+  D --> F["10 함정"]
+  M --> F
+```
+
+스킬과 문서의 대응:
+
+| 스킬 | 근거 문서 | 쓰는 양식 |
+|---|---|---|
+| `second-model-delegation` | `02`, `07`, `09` | `templates/delegation-request.md` |
+| `work-records` | `04` | `templates/thread-log.md`, `templates/thread-status.md` |
+| `rule-hygiene` | `05`, `06` | `templates/rule-article.md` |
+
+## 표기 규칙
+
+- 규칙 상태: [운영] [시범] [제안]
+- 근거 신뢰도: [확인] [중간] [미확인]
+- 수치 옆에는 측정 날짜와 조건을 적는다.

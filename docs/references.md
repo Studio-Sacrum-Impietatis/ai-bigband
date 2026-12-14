@@ -1,0 +1,58 @@
+# 근거 자료
+
+신뢰도 표기:
+
+| 표기 | 뜻 |
+|---|---|
+| [확인] | 원문을 열어 문구를 확인 |
+| [중간] | 공식 문서 검색 요약이나 2차 자료로만 확인 |
+| [미확인] | 주장만 있고 원문 확인 못 함 |
+
+열람일은 2026-12-07 ~ 2026-12-15. 개인, 제3자 자료의 수치는 그 작성자의 측정으로만 본다.
+
+## 공식 문서
+
+| 출처 | 쓴 곳 | 신뢰도 |
+|---|---|---|
+| Claude Code memory: https://code.claude.com/docs/en/memory | `05` 200줄 권고, 규칙은 참고 맥락 | [확인] |
+| Claude Code hooks: https://code.claude.com/docs/en/hooks-guide | `05` 압축 뒤 재주입 | [확인] |
+| Claude Code skills: https://code.claude.com/docs/en/skills | `05` 스킬 로드 방식 | [확인] |
+| Anthropic, Effective context engineering for AI agents (2025-09-29): https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents | `05` | [확인] |
+| Anthropic, Effective harnesses for long-running agents (2025-11-26): https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents | `04` 진행 파일 | [확인] |
+| OpenAI, Harness engineering (2026-02-11): https://openai.com/index/harness-engineering/ | `05` 100줄 지도 | [확인] |
+| Antigravity 추가 약관: https://antigravity.google/terms | `07` `09` | [확인] |
+| Antigravity CLI 헤드리스: https://antigravity.google/docs/cli/headless/ | `07` | [확인] |
+| Antigravity CLI 권한: https://antigravity.google/docs/cli/permissions | `07` `08` | [확인] |
+| Antigravity 요금제와 모델: https://antigravity.google/docs/plans , https://antigravity.google/docs/models | `02` | [확인] |
+| GitHub spec-kit: https://github.com/github/spec-kit | `05` 헌법 파일 | [확인] |
+
+## 연구
+
+| 출처 | 쓴 곳 | 신뢰도 |
+|---|---|---|
+| IFScale (2025-07): https://arxiv.org/abs/2507.11538 | `05` | [확인] |
+| Chroma, Context Rot (2025-07): https://www.trychroma.com/research/context-rot | `05` | [확인] |
+| Evaluating AGENTS.md (2026): https://arxiv.org/abs/2602.11988 | `05` | [확인] |
+| On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents (2026-01): arXiv 2601.20404 | `05` 반대 방향 결과(파일 품질에 따라 갈림) | [확인] |
+| VideoGameBench (2025): https://arxiv.org/abs/2505.18134 | `08` 범용 모델 화면 기반 플레이 최고 0.48% | [확인], 원 조사(2026-12-14) 기준 |
+| VideoGameQA-Bench (NeurIPS 2025): https://arxiv.org/abs/2505.15952 | `08` 이미지 결함 탐지 최대 82.8%, 영상 78.1% | [확인], 원 조사 기준 |
+| VideoGlitchBench (2026-04): https://arxiv.org/abs/2604.07818 | `08` 자유 서술 결함 찾기 F1 약 21~26% | [확인], 원 조사 기준 |
+| TITAN (2025-09): https://arxiv.org/abs/2509.22170 | `08` 게임 상태를 구조화해 넘기는 쪽이 성과가 좋음 | [중간] |
+
+## 실무 사례
+
+| 출처 | 쓴 곳 | 신뢰도 |
+|---|---|---|
+| Vercel, AGENTS.md outperforms skills in our agent evals (2026-01-27): https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals | `05` | [확인], 업체 자체 평가 |
+| HumanLayer, Writing a good CLAUDE.md (2025-11-25): https://www.humanlayer.dev/blog/writing-a-good-claude-md | `05` | [확인] |
+| claude-code 이슈 #43733: https://github.com/anthropics/claude-code/issues/43733 | `05` 압축 복구 한계 | [확인] |
+| Guney-Tepeli/gemini-delegation-for-claude-code: https://github.com/Guney-Tepeli/gemini-delegation-for-claude-code | `02` 위임 토큰 절감, 작은 일은 손해 | [확인] |
+| yuting0624/antigravity-for-claude-code: https://github.com/yuting0624/antigravity-for-claude-code | `02` 큰 작업 혼합 방식 절감, 결과 검증 | [확인] |
+| 3 Claude Code sessions in parallel for 8 hours: https://dev.to/kenimo49/i-ran-3-claude-code-sessions-in-parallel-for-8-hours-they-overwrote-each-others-context-twice-4bba | `04` 잠금 없는 공유 파일 | [확인] |
+| Session handoff pattern: https://sahaavi.github.io/agentic-playbook/reference/patterns/session-handoff.html | `04` 고정 항목 인계 | [확인] |
+| ruler: https://github.com/intellectronica/ruler , rulesync: https://github.com/dyoshikawa/rulesync | `05` 단일 원본에서 생성 | [확인] |
+| Beads: https://github.com/steveyegge/beads | `05` 세션 간 작업 기억 | [확인] |
+
+## 이 묶음의 실측
+
+`02` `04` `07` `08`의 수치는 2026-12-07 ~ 12-15 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.

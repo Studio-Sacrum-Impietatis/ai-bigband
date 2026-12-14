@@ -1,0 +1,13 @@
+{
+  "name": "ai-bigband",
+  "description": "여러 AI 에이전트와 플랫폼을 함께 쓰는 작업 방식 플러그인",
+  "owner": {
+    "name": "Studio Sacrum Impietatis"
+  },
+  "plugins": [
+    {
+      "name": "ai-bigband",
+      "source": "./"
+    }
+  ]
+}
