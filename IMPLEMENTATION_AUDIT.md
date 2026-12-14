@@ -50,6 +50,13 @@
 | JSON 파일 파싱 | `plugin.json`, `marketplace.json`, `settings.json` 3개 통과 |
 | 스킬 머리말 | 3개 모두 `name`, `description` 있음 |
 
+## 5. 후원 버튼 (2026-12-15 추가)
+
+| 항목 | 결과 |
+|---|---|
+| `.github/FUNDING.yml` 내용 | `github: VinylStage` 한 줄. 운영자 개인 `.github` 레포 설정과 같음 |
+| 실명, 계좌, 이메일, 다른 후원 링크 | 넣지 않음 |
+
 ## 미실행
 
 - 플러그인 실제 설치 시험(`/plugin marketplace add`)은 공개 후 로컬 Claude Code에서 한다.
