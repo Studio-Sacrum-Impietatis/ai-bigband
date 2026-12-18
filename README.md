@@ -93,7 +93,7 @@ ai-bigband is a field-tested playbook for running several AI agents and two or m
 
 ## 레포 구조
 
-`ARCHITECTURE.md`에 폴더별 역할을 적었다. 앞으로 할 일은 `ROADMAP.md`, 공개 전 점검 결과는 `IMPLEMENTATION_AUDIT.md`.
+`ARCHITECTURE.md`에 폴더별 역할을 적었다. 앞으로 할 일은 `ROADMAP.md`, 공개 전 점검 결과는 `IMPLEMENTATION_AUDIT.md`. 매주 금요일 점검해 고치고, 바뀐 내용은 `CHANGELOG.md`에 적는다.
 
 ## 라이선스
 

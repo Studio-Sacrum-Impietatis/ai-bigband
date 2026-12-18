@@ -20,7 +20,8 @@
 | Anthropic, Effective context engineering for AI agents (2025-09-29): https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents | `05` | [확인] |
 | Anthropic, Effective harnesses for long-running agents (2025-11-26): https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents | `04` 진행 파일 | [확인] |
 | OpenAI, Harness engineering (2026-02-11): https://openai.com/index/harness-engineering/ | `05` 100줄 지도 | [확인] |
-| Antigravity 추가 약관: https://antigravity.google/terms | `07` `09` | [확인] |
+| Antigravity 추가 약관: https://antigravity.google/terms | `07` `09` | [확인], 2026-12-16 다시 열람 |
+| Antigravity FAQ: https://antigravity.google/docs/faq/ | `07` 다른 하네스에서 도구로 호출 허용 | [확인], 2026-12-16 열람 |
 | Antigravity CLI 헤드리스: https://antigravity.google/docs/cli/headless/ | `07` | [확인] |
 | Antigravity CLI 권한: https://antigravity.google/docs/cli/permissions | `07` `08` | [확인] |
 | Antigravity 요금제와 모델: https://antigravity.google/docs/plans , https://antigravity.google/docs/models | `02` | [확인] |
@@ -38,6 +39,7 @@
 | VideoGameQA-Bench (NeurIPS 2025): https://arxiv.org/abs/2505.15952 | `08` 이미지 결함 탐지 최대 82.8%, 영상 78.1% | [확인], 원 조사 기준 |
 | VideoGlitchBench (2026-04): https://arxiv.org/abs/2604.07818 | `08` 자유 서술 결함 찾기 F1 약 21~26% | [확인], 원 조사 기준 |
 | TITAN (2025-09): https://arxiv.org/abs/2509.22170 | `08` 게임 상태를 구조화해 넘기는 쪽이 성과가 좋음 | [중간] |
+| Anthropic, Project Vend: Phase two (2025-12-18): https://www.anthropic.com/research/project-vend-2 | `07` 같은 모델 감독이 승인 쪽으로 기움(약 8배) | [확인], 2026-12-18 원문 문장 확인 |
 
 ## 실무 사례
 
@@ -52,7 +54,8 @@
 | Session handoff pattern: https://sahaavi.github.io/agentic-playbook/reference/patterns/session-handoff.html | `04` 고정 항목 인계 | [확인] |
 | ruler: https://github.com/intellectronica/ruler , rulesync: https://github.com/dyoshikawa/rulesync | `05` 단일 원본에서 생성 | [확인] |
 | Beads: https://github.com/steveyegge/beads | `05` 세션 간 작업 기억 | [확인] |
+| review-council: https://github.com/WiktorStarczewski/review-council | `07` "Agreement is not proof" | [확인], 2026-12-18 README 확인 |
 
 ## 이 묶음의 실측
 
-`02` `04` `07` `08`의 수치는 2026-12-07 ~ 12-15 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
+`02` `04` `05` `07` `08`의 수치는 2026-12-07 ~ 12-18 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
