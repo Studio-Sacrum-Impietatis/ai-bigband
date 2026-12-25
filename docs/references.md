@@ -8,13 +8,13 @@
 | [중간] | 공식 문서 검색 요약이나 2차 자료로만 확인 |
 | [미확인] | 주장만 있고 원문 확인 못 함 |
 
-열람일은 2026-12-07 ~ 2026-12-15. 개인, 제3자 자료의 수치는 그 작성자의 측정으로만 본다.
+열람일은 2026-12-07 ~ 2026-12-22. 개인, 제3자 자료의 수치는 그 작성자의 측정으로만 본다.
 
 ## 공식 문서
 
 | 출처 | 쓴 곳 | 신뢰도 |
 |---|---|---|
-| Claude Code memory: https://code.claude.com/docs/en/memory | `05` 200줄 권고, 규칙은 참고 맥락 | [확인] |
+| Claude Code memory: https://code.claude.com/docs/en/memory | `05` 200줄 권고, 규칙은 참고 맥락. `02` `CLAUDE.md`와 `AGENTS.md`가 같이 있을 때(2026-12-22 확인) | [확인] |
 | Claude Code hooks: https://code.claude.com/docs/en/hooks-guide | `05` 압축 뒤 재주입 | [확인] |
 | Claude Code skills: https://code.claude.com/docs/en/skills | `05` 스킬 로드 방식 | [확인] |
 | Anthropic, Effective context engineering for AI agents (2025-09-29): https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents | `05` | [확인] |
@@ -26,6 +26,10 @@
 | Antigravity CLI 권한: https://antigravity.google/docs/cli/permissions | `07` `08` | [확인] |
 | Antigravity 요금제와 모델: https://antigravity.google/docs/plans , https://antigravity.google/docs/models | `02` | [확인] |
 | GitHub spec-kit: https://github.com/github/spec-kit | `05` 헌법 파일 | [확인] |
+| Claude Code channels: https://code.claude.com/docs/en/channels , https://code.claude.com/docs/en/channels-reference | `11` 채팅 채널, 허용 목록, 권한 확인 전달, 연구 미리보기 | [확인], 2026-12-22 |
+| Codex 승인과 보안: https://learn.chatgpt.com/docs/agent-approvals-security | `02` `07` 읽기 전용 샌드박스, 승인 정책, 샌드박스 시험 명령 | [확인], 2026-12-22 |
+| openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc | `02` Claude Code용 공식 플러그인. 무료 플랜 포함. 우리는 아직 쓰지 않음 | [확인], 2026-12-22 README |
+| AGENTS.md: https://agents.md | `02` 모델 구분 없는 지침 파일 | [확인], 2026-12-22 |
 
 ## 연구
 
@@ -54,8 +58,9 @@
 | Session handoff pattern: https://sahaavi.github.io/agentic-playbook/reference/patterns/session-handoff.html | `04` 고정 항목 인계 | [확인] |
 | ruler: https://github.com/intellectronica/ruler , rulesync: https://github.com/dyoshikawa/rulesync | `05` 단일 원본에서 생성 | [확인] |
 | Beads: https://github.com/steveyegge/beads | `05` 세션 간 작업 기억 | [확인] |
+| llm-council: https://github.com/karpathy/llm-council | `11` 독립 의견, 익명 교차 평가, 의장 종합 | [확인], 2026-12-22 README |
 | review-council: https://github.com/WiktorStarczewski/review-council | `07` "Agreement is not proof" | [확인], 2026-12-18 README 확인 |
 
 ## 이 묶음의 실측
 
-`02` `04` `05` `07` `08`의 수치는 2026-12-07 ~ 12-18 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
+`02` `04` `05` `07` `08` `11`의 수치는 2026-12-07 ~ 12-22 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.

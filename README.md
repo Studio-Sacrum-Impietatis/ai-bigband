@@ -11,7 +11,7 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 | 밴드리더 | 사람(운영자). 방향, 비용, 승인을 정한다 | `docs/01` |
 | 리드 연주자 | 코디네이터 세션. 작업을 스레드에 나누고 기록을 모은다 | `docs/03` |
 | 섹션 | 작업 스레드. 한 스레드가 한 작업을 맡는다 | `docs/03` |
-| 객원 연주자 | 보조 모델(다른 회사 모델). 조사, 문구 검수, 화면 판정 | `docs/02`, `docs/07` |
+| 객원 연주자 | 보조 모델(다른 회사 모델). 조사, 문구 검수, 화면 판정, 반대 검토 | `docs/02`, `docs/07`, `docs/11` |
 | 연습실 | 로컬 모델. 비용 없는 시험 호출 | `docs/02` |
 | 편곡(악보) | 규칙과 메모리 | `docs/05` |
 | 공연 일지 | 작업 기록(이슈, 스레드 로그, 상태 파일) | `docs/04` |
@@ -30,6 +30,7 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 | 봇 플레이 + AI 화면 판정 | [docs/08-ai-playtest.md](docs/08-ai-playtest.md) |
 | 보내면 안 되는 자료, AI 표기, 공개 레포 위생 | [docs/09-safety-and-attribution.md](docs/09-safety-and-attribution.md) |
 | 실제로 겪은 함정 | [docs/10-pitfalls.md](docs/10-pitfalls.md) |
+| 여러 모델이 한 안건을 같이 보는 협의 | [docs/11-multi-model-council.md](docs/11-multi-model-council.md) |
 | 근거 자료와 신뢰도 | [docs/references.md](docs/references.md) |
 
 ## 누구를 위한 문서인가
@@ -41,7 +42,7 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 ## 읽는 순서
 
 1. `01-principles.md`로 전체 그림을 본다.
-2. 지금 겪는 문제에 맞는 문서로 간다. 맥락 유실이면 `04`와 `05`, 두 번째 모델 도입이면 `02`와 `07`.
+2. 지금 겪는 문제에 맞는 문서로 간다. 맥락 유실이면 `04`와 `05`, 두 번째 모델 도입이면 `02`와 `07`, 모델 셋의 의견을 모아 결정하려면 `11`.
 3. 적용할 때는 `templates/`의 양식을 복사해 고친다.
 
 ## 표기
@@ -74,7 +75,7 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 
 ## English summary
 
-ai-bigband is a field-tested playbook for running several AI agents and two or more AI platforms in parallel as a solo developer: a lead agent (Claude) that owns code, git and decisions, a second model (Gemini via Antigravity CLI) for review, research and visual QA under a locked-down permission policy, and local models for test calls. It covers coordinator and thread orchestration, a daily start/end cycle, zero-loss work records, project scope separation, and how to keep rules and memory from rotting as they grow. Documents are written in Korean. Numbers are our own measurements with dates and conditions attached.
+ai-bigband is a field-tested playbook for running several AI agents and two or more AI platforms in parallel as a solo developer: a lead agent (Claude) that owns code, git and decisions, a second model (Gemini via Antigravity CLI) for review, research and visual QA under a locked-down permission policy (automated calls paused since 2026-12-24, see `docs/07`), a third model (GPT via Codex CLI, on trial) as a read-only critic, and local models for test calls. It covers coordinator and thread orchestration, a daily reporting cycle, zero-loss work records, project scope separation, a file-queue council where three models review one agenda and a human decides, and how to keep rules and memory from rotting as they grow. Documents are written in Korean. Numbers are our own measurements with dates and conditions attached.
 
 ## 질문, 제안, 적용 사례
 
