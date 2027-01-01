@@ -1,6 +1,6 @@
 # ai-bigband
 
-AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동시에 굴리는 작업 방식을 정리한 문서 묶음이다. 1인 인디 게임 스튜디오 Studio Sacrum Impietatis가 2026년 11~12월에 실제로 쓰면서 고친 규칙을 바탕으로 했다.
+AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동시에 굴리는 작업 방식을 정리한 문서 묶음이다. 인디 게임 스튜디오 Studio Sacrum Impietatis가 2026년 11~12월에 실제로 쓰면서 고친 규칙을 바탕으로 했다.
 
 이 레포는 [little-jotjotsaw-base](https://github.com/VinylStage/little-jotjotsaw-base)에서 나왔다. 그 레포의 로컬 모델 위임과 무인 실행 기록(2026년 7~9월)은 `docs/14`와 `docs/15`로 옮겼고, 앞으로는 이 레포만 고친다.
 
