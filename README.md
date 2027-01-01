@@ -2,6 +2,8 @@
 
 AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동시에 굴리는 작업 방식을 정리한 문서 묶음이다. 1인 인디 게임 스튜디오 Studio Sacrum Impietatis가 2026년 11~12월에 실제로 쓰면서 고친 규칙을 바탕으로 했다.
 
+이 레포는 [little-jotjotsaw-base](https://github.com/VinylStage/little-jotjotsaw-base)에서 나왔다. 그 레포의 로컬 모델 위임과 무인 실행 기록(2026년 7~9월)은 `docs/14`와 `docs/15`로 옮겼고, 앞으로는 이 레포만 고친다.
+
 ## 이름과 역할 이름
 
 빅밴드는 여러 섹션이 한 편곡을 보고 동시에 연주하고, 밴드리더가 순서와 큐를 정한다. 이 레포의 구조가 그와 비슷해서 이름으로 썼다. 비유는 아래 역할 이름까지만 쓴다. 본문은 실제 도구 이름과 파일 형식으로 적는다.
@@ -31,6 +33,10 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 | 보내면 안 되는 자료, AI 표기, 공개 레포 위생 | [docs/09-safety-and-attribution.md](docs/09-safety-and-attribution.md) |
 | 실제로 겪은 함정 | [docs/10-pitfalls.md](docs/10-pitfalls.md) |
 | 여러 모델이 한 안건을 같이 보는 협의 | [docs/11-multi-model-council.md](docs/11-multi-model-council.md) |
+| 작업 흐름을 표준과 견주고 그림을 규칙과 묶기 | [docs/12-process-flows.md](docs/12-process-flows.md) |
+| 규칙을 스킬로 옮기기 [시범] | [docs/13-rules-to-skills.md](docs/13-rules-to-skills.md) |
+| 로컬 모델에 코딩을 맡긴 기록 | [docs/14-local-coding-delegation.md](docs/14-local-coding-delegation.md) |
+| 사람이 없는 동안 돌릴 때 | [docs/15-unattended-runs.md](docs/15-unattended-runs.md) |
 | 근거 자료와 신뢰도 | [docs/references.md](docs/references.md) |
 
 ## 누구를 위한 문서인가
@@ -42,7 +48,7 @@ AI 에이전트 여러 개와 AI 플랫폼 두 곳 이상을 한 사람이 동�
 ## 읽는 순서
 
 1. `01-principles.md`로 전체 그림을 본다.
-2. 지금 겪는 문제에 맞는 문서로 간다. 맥락 유실이면 `04`와 `05`, 두 번째 모델 도입이면 `02`와 `07`, 모델 셋의 의견을 모아 결정하려면 `11`.
+2. 지금 겪는 문제에 맞는 문서로 간다. 맥락 유실이면 `04`와 `05`, 두 번째 모델 도입이면 `02`와 `07`, 모델 셋의 의견을 모아 결정하려면 `11`, 규칙과 절차가 늘어 감당이 안 되면 `12`와 `13`, 로컬 모델에 코드를 맡기려면 `14`, 밤새 돌리려면 `15`.
 3. 적용할 때는 `templates/`의 양식을 복사해 고친다.
 
 ## 표기
