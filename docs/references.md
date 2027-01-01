@@ -30,6 +30,11 @@
 | Codex 승인과 보안: https://learn.chatgpt.com/docs/agent-approvals-security | `02` `07` 읽기 전용 샌드박스, 승인 정책, 샌드박스 시험 명령 | [확인], 2026-12-22 |
 | openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc | `02` Claude Code용 공식 플러그인. 무료 플랜 포함. 우리는 아직 쓰지 않음 | [확인], 2026-12-22 README |
 | LanguageTool: https://languagetool.org | `07` 번역 검수에서 함께 돌려 본 문법 검사 도구(6.6, 로컬 실행) | [확인], 2026-12-28 직접 실행 |
+| Claude Code skills: https://code.claude.com/docs/en/skills | `13` 압축 뒤 스킬이 다시 실리는 범위 | [확인], 2027-01-01 |
+| Claude 프로젝트: https://code.claude.com/docs/en/claude-projects | `13` 클라우드 스레드는 레포 설정의 훅을 실행하지 않음 | [확인], 2027-01-01 |
+| ISO 9001 소개: https://committee.iso.org/standard/88464.html | `12` 프로세스 접근. 표준 본문은 읽지 않음 | [중간], 2026-12-30 공개 자료만 |
+| BPMN(ISO/IEC 19510): https://www.omg.org/spec/BPMN/ISO/19510/PDF | `12` 흐름도 기호 | [확인], 2026-12-30 |
+| C4 모델: https://c4model.com/faq | `12` 층을 나눠 확대하는 방식 | [확인], 2026-12-30 |
 | AGENTS.md: https://agents.md | `02` 모델 구분 없는 지침 파일 | [확인], 2026-12-22 |
 
 ## 연구
@@ -51,6 +56,7 @@
 | 출처 | 쓴 곳 | 신뢰도 |
 |---|---|---|
 | Vercel, AGENTS.md outperforms skills in our agent evals (2026-01-27): https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals | `05` | [확인], 업체 자체 평가 |
+| Scott Spence, skill activation evals (2026-02-08): https://scottspence.com/posts/measuring-claude-code-skill-activation-with-sandboxed-evals | `13` 스킬이 불린 비율, 요청 22개를 두 번 | [확인], 2027-01-01 원문 표 확인, 개인 평가 |
 | HumanLayer, Writing a good CLAUDE.md (2025-11-25): https://www.humanlayer.dev/blog/writing-a-good-claude-md | `05` | [확인] |
 | claude-code 이슈 #43733: https://github.com/anthropics/claude-code/issues/43733 | `05` 압축 복구 한계 | [확인] |
 | Guney-Tepeli/gemini-delegation-for-claude-code: https://github.com/Guney-Tepeli/gemini-delegation-for-claude-code | `02` 위임 토큰 절감, 작은 일은 손해 | [확인] |
@@ -64,4 +70,6 @@
 
 ## 이 묶음의 실측
 
-`02` `03` `04` `05` `07` `08` `09` `11`의 수치는 2026-12-07 ~ 2027-01-01 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
+`14`와 `15`의 수치는 2026년 7~9월에 다른 구성(로컬 Ollama와 코딩 도구, 로컬 세션 여럿)에서 잰 기록을 little-jotjotsaw-base에서 옮긴 것이다. 다시 재지 않았다.
+
+`02` `03` `04` `05` `07` `08` `09` `11` `12` `13`의 수치는 2026-12-07 ~ 2027-01-01 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
