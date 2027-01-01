@@ -8,7 +8,7 @@
 | [중간] | 공식 문서 검색 요약이나 2차 자료로만 확인 |
 | [미확인] | 주장만 있고 원문 확인 못 함 |
 
-열람일은 2026-12-07 ~ 2026-12-22. 개인, 제3자 자료의 수치는 그 작성자의 측정으로만 본다.
+열람일은 2026-12-07 ~ 2026-12-28. 개인, 제3자 자료의 수치는 그 작성자의 측정으로만 본다.
 
 ## 공식 문서
 
@@ -29,6 +29,7 @@
 | Claude Code channels: https://code.claude.com/docs/en/channels , https://code.claude.com/docs/en/channels-reference | `11` 채팅 채널, 허용 목록, 권한 확인 전달, 연구 미리보기 | [확인], 2026-12-22 |
 | Codex 승인과 보안: https://learn.chatgpt.com/docs/agent-approvals-security | `02` `07` 읽기 전용 샌드박스, 승인 정책, 샌드박스 시험 명령 | [확인], 2026-12-22 |
 | openai/codex-plugin-cc: https://github.com/openai/codex-plugin-cc | `02` Claude Code용 공식 플러그인. 무료 플랜 포함. 우리는 아직 쓰지 않음 | [확인], 2026-12-22 README |
+| LanguageTool: https://languagetool.org | `07` 번역 검수에서 함께 돌려 본 문법 검사 도구(6.6, 로컬 실행) | [확인], 2026-12-28 직접 실행 |
 | AGENTS.md: https://agents.md | `02` 모델 구분 없는 지침 파일 | [확인], 2026-12-22 |
 
 ## 연구
@@ -63,4 +64,4 @@
 
 ## 이 묶음의 실측
 
-`02` `04` `05` `07` `08` `11`의 수치는 2026-12-07 ~ 12-22 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
+`02` `03` `04` `05` `07` `08` `09` `11`의 수치는 2026-12-07 ~ 2027-01-01 한 사람 환경(Windows PC, 맥북, claude.ai 프로젝트)에서 잰 값이다. 표본이 작다. 표마다 날짜와 조건을 적었다.
