@@ -57,13 +57,15 @@ import pathlib
 import re
 import sys
 
-RULE = re.compile(r"^### (R-\d+) .*\n상태: (\S+)", re.M)
+ID = r"R-\d+(?:-\d+)*"
+RULE = re.compile(rf"^### ({ID}) .*\n상태: (\S+)", re.M)
 
 
 def citation_errors(rules_text, flows_text):
     status = dict(RULE.findall(rules_text))
-    errors = []
-    for rule in sorted(set(re.findall(r"R-\d+", flows_text))):
+    cited = sorted(set(re.findall(ID, flows_text)))
+    errors = [] if cited else ["규칙 번호가 하나도 없음"]
+    for rule in cited:
         if rule not in status:
             errors.append(f"{rule}: 없는 규칙")
         elif status[rule] == "폐지":
@@ -81,11 +83,13 @@ if __name__ == "__main__":
 python3 check_flows.py rules.md flows.md
 ```
 
+번호는 `R-03`과 `R-03-07` 모양을 모두 읽는다. 그림 문서에 번호가 하나도 없어도 실패한다. 번호를 빠뜨린 것이 통과로 보이지 않게 하려는 것이다.
+
 이 검사는 번호만 본다. 규칙의 뜻이 바뀌었는데 번호가 그대로면 통과한다. 그래서 규칙을 고치는 점검표에 한 줄을 더했다.
 
 > 바뀐 규칙 번호를 그림 문서에서 찾고, 있으면 그림을 고치거나 PR에 "그림 영향 없음"이라고 적는다.
 
-검사를 붙일 때는 일부러 폐지된 번호와 없는 번호를 넣어 정말 실패하는지 먼저 본다.
+검사를 붙일 때는 일부러 폐지된 번호와 없는 번호를 넣고, 번호를 모두 지운 글도 넣어 정말 실패하는지 먼저 본다.
 
 ## 4. 흐름도 예시
 
